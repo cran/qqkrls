@@ -1,0 +1,17 @@
+6f05a76a101d5245bb094b6555dfa30f *DESCRIPTION
+4b1d0ccc863a8275047a0206804350a0 *NAMESPACE
+a758539e235712a8bafe39b3b1bc0012 *NEWS.md
+74e242acff83b8cfcad2a56c14e62678 *R/colors.R
+222f3fccaf9c0774cb945fc91c3de094 *R/plotting.R
+2ad5342e0e13c4c1ab3f09bddcbb0d00 *R/qqkrls-package.R
+1faa702283cd7b6564658655e641c6fb *R/qqkrls.R
+3d210720e51b23ce6896d16b70441072 *R/zzz.R
+d54042561b90aafd8a9a202ea63e1e4b *build/partial.rdb
+d0d39b28e8c45dc71a031eec64349dcd *inst/CITATION
+3842e2fdc27b8a4c3b3ada3a0bfe1d4f *man/parula_colors.Rd
+e63d6295feb72e22c93059c261e5211e *man/plot_qqkrls_3d.Rd
+56d88a39bacca7a8b4fe8fe64a416062 *man/qqkrls-package.Rd
+bf6139817104a5b19feb412f9d50f21f *man/qqkrls.Rd
+0088e20199b457bcf62deffc6d153d2f *man/qqkrls_to_matrix.Rd
+8f4bd15d32dd7b56b9dbe07e186a5cb1 *tests/testthat.R
+23cf228dfb5ad34510332794b8448223 *tests/testthat/test-basic.R
